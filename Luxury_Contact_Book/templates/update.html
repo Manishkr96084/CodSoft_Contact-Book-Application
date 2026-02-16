@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Update Contact</h2>
+    <form method="POST">
+        <input type="text" name="name" value="{{ contact.name }}" required>
+        <input type="text" name="phone" value="{{ contact.phone }}" required>
+        <input type="email" name="email" value="{{ contact.email }}" required>
+        <input type="text" name="address" value="{{ contact.address }}" required>
+        <button type="submit">Update Contact</button>
+    </form>
+</div>
+
+</body>
+</html>
